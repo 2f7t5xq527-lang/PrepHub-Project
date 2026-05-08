@@ -1,0 +1,8 @@
+{
+  "name": "Remix: PrepHub - English B1/B2",
+  "description": "A minimalist, Apple-style web application prototype for university prep students to improve their B1-B2 level English skills across Grammar, Vocabulary, Speaking, and Writing.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": []
+}
