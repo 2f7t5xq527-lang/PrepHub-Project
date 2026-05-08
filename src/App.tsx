@@ -1,5 +1,6 @@
 import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
+import { Analytics } from '@vercel/analytics/react';
 import { Dashboard } from './components/Dashboard';
 import { GrammarHub } from './components/GrammarHub';
 import { VocabularyFlashcards } from './components/VocabularyFlashcards';
@@ -31,9 +32,11 @@ export default function App() {
   }, [activeModule]);
 
   return (
-    <div className="min-h-screen bg-slate-50 font-sans text-slate-900 flex flex-col">
-      {/* Header */}
-      <header className="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
+    <>
+      <Analytics />
+      <div className="min-h-screen bg-slate-50 font-sans text-slate-900 flex flex-col">
+        {/* Header */}
+        <header className="bg-white border-b border-slate-200 sticky top-0 z-50 shadow-sm">
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
           <div 
             className="flex items-center gap-3 cursor-pointer group"
@@ -107,5 +110,6 @@ export default function App() {
         </div>
       </main>
     </div>
+    </>
   );
 }
